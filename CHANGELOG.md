@@ -6,6 +6,10 @@ All notable changes to this integration are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.0.6] - 2026-12-22
+
+- Maintenance release, no functional change.
+
 ## [1.0.5] - 2026-11-18
 
 ### Changed
@@ -45,7 +49,8 @@ All notable changes to this integration are documented here. The format follows
 - "Test the connection" and "List the offers" actions.
 - English, French, German and Spanish texts and documentation.
 
-[Unreleased]: https://github.com/prohand/gladys-hydroquebec-peak/compare/v1.0.5...HEAD
+[Unreleased]: https://github.com/prohand/gladys-hydroquebec-peak/compare/v1.0.6...HEAD
+[1.0.6]: https://github.com/prohand/gladys-hydroquebec-peak/compare/v1.0.5...v1.0.6
 [1.0.5]: https://github.com/prohand/gladys-hydroquebec-peak/compare/v1.0.4...v1.0.5
 [1.0.4]: https://github.com/prohand/gladys-hydroquebec-peak/compare/v1.0.3...v1.0.4
 [1.0.3]: https://github.com/prohand/gladys-hydroquebec-peak/compare/v1.0.2...v1.0.3
